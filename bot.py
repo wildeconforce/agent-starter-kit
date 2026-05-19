@@ -19,7 +19,7 @@ TELEGRAM_BOT_TOKEN = "여기에_본인_봇토큰_붙여넣기"
 # 비워두면 누구나 봇 사용 가능. 본인만 쓰려면 [123456789] 형태로 입력.
 ALLOWED_USER_IDS = []
 
-MODEL_NAME = "gemini-2.5-flash"
+MODEL_NAME = "gemini-3.5-flash"  # 2026-05-19 GA. 2.5 호환 fallback: "gemini-2.5-flash"
 # ==========================================
 
 WORKSPACE = os.path.join(os.path.expanduser("~"), "Desktop", "agent-workspace")

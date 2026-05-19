@@ -130,14 +130,21 @@ AgentClient.exe 흐름: 더블클릭 → "시작" 버튼 클릭
 
 ## 5. 모델 선택 가이드
 
-> 이 키트는 기본적으로 **Google Gemini 2.5 Flash** 를 사용합니다 (무료, function calling 가장 안정).
+> 이 키트는 기본적으로 **Google Gemini 3.5 Flash** 를 사용합니다 (2026-05-19 GA, function calling 더 안정 + 에이전트 작업 성능 향상). 무료 한도 내 동작.
 > 다른 모델로 바꾸고 싶다면 아래 비교표 참고하세요.
+
+> **2.5 → 3.5 마이그레이션 노트** (v1.1-beta, 2026-05-20):
+> - 모델 ID 만 `gemini-2.5-flash` → `gemini-3.5-flash` 로 변경 (drop-in)
+> - 기존 `google-generativeai` SDK 와 호환 (FutureWarning 떠도 정상)
+> - 문제 발생 시 `bot.py` 의 `MODEL_NAME` 을 `"gemini-2.5-flash"` 로 복원
+> - 3.5 Flash 는 `thinking_level` 디폴트 `medium` — 단순 작업은 응답이 약간 느려질 수 있음
 
 ### 5-1. 무료 모델 비교 (2026-05 기준)
 
 | 모델 | 출처 | 호출 방식 | 한국어 | Function Calling | 무료 한도 | 추천 용도 |
 |------|------|-----------|--------|------------------|-----------|-----------|
-| **Gemini 2.5 Flash** | Google AI Studio API | 직접 API | ⭐⭐⭐⭐⭐ | ⭐⭐⭐⭐⭐ 안정 | 15 RPM / 1500 RPD / 250K TPM | **글쓰기 + 작업 자동화 전반 (기본)** |
+| **Gemini 3.5 Flash** | Google AI Studio API | 직접 API | ⭐⭐⭐⭐⭐ | ⭐⭐⭐⭐⭐ 최고 안정 | Free tier 존재 (AI Studio 에서 확인) | **글쓰기 + 작업 자동화 전반 (기본, 2026-05-19 GA)** |
+| **Gemini 2.5 Flash** | Google AI Studio API | 직접 API | ⭐⭐⭐⭐⭐ | ⭐⭐⭐⭐⭐ 안정 | 10 RPM / 250 RPD / 250K TPM | 3.5 호환 이슈 시 fallback |
 | **Gemini 2.5 Pro** | Google AI Studio API | 직접 API | ⭐⭐⭐⭐⭐ | ⭐⭐⭐⭐⭐ | 5 RPM / 100 RPD | 어려운 추론 / 긴 문서 분석 |
 | **DeepSeek V3.1** | DeepSeek API or OpenRouter | API | ⭐⭐⭐ | ⭐⭐⭐⭐ | $0.27/1M (저렴) | 비용 우선 / 대량 처리 |
 | **Qwen 3 (235B)** | OpenRouter free | API | ⭐⭐⭐⭐ | ⭐⭐⭐⭐ | OpenRouter 일일 한도 | 한국어 양호 + 멀티턴 |
