@@ -13,7 +13,7 @@
 ## 1. 이 키트가 하는 일
 
 - 작업 폴더의 파일 읽기 / 쓰기
-- 인터넷 검색 (Gemini 그라운딩)
+- 인터넷 검색 (DuckDuckGo)
 - 웹페이지 내용 가져오기
 - 자료 조사 후 정리 · 글쓰기
 - 컴퓨터 켜질 때 자동 시작
@@ -294,7 +294,7 @@ AgentClient.exe 흐름: 더블클릭 → "시작" 버튼 클릭
 | `list_files(directory)` | 작업 폴더 목록 |
 | `read_file(filename)` | 파일 읽기 |
 | `write_file(filename, content)` | 파일 쓰기 |
-| `web_search(query)` | 웹 검색 (Gemini 그라운딩) |
+| `web_search(query)` | 웹 검색 (DuckDuckGo) |
 | `fetch_url(url)` | 웹페이지 내용 가져오기 |
 
 도구를 더 추가하려면 `bot.py` 에 새 함수를 정의하고 `TOOLS` 리스트에 넣으면 됩니다.
