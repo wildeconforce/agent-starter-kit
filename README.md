@@ -1,3 +1,7 @@
+> **새 버전 v2가 나왔습니다 →** [wildeconforce/agent-starter-kit-v2](https://github.com/wildeconforce/agent-starter-kit-v2)
+> 클로드 구독(Pro/Max)만 있으면 exe 하나로 Claude Code + 텔레그램 봇 + 리모트 컨트롤 + 목적별 작업 팩까지. API 키가 필요 없습니다.
+> 이 저장소(v1, Gemini 자체 봇)는 더 이상 업데이트하지 않습니다.
+
 # telegram-ai-agent
 
 폰에서 텔레그램으로 호출하는 나만의 AI 에이전트.
