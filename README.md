@@ -291,6 +291,11 @@ AgentClient.exe 흐름: 더블클릭 → "시작" 버튼 클릭
 
 ---
 
+
+## Security
+
+Audited with Claude Mythos 5.2 (early access) in December 2026.
+
 ## 9. 내장 도구 5 개 (Function Calling)
 
 | 도구 | 역할 |
